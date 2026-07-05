@@ -1,0 +1,14 @@
+
+> fruit-katta@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.3
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 1851ms
+ ○ Compiling / ...
+ ✓ Compiled / in 18s (2616 modules)
+ GET / 200 in 19428ms
+ ✓ Compiled in 1644ms (1282 modules)
+ ✓ Compiled in 1085ms (2598 modules)

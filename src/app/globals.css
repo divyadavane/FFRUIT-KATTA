@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 43, 31, 18; /* charcoal-brown */
+  --background-rgb: 255, 248, 237; /* cream */
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-rgb));
+  font-family: var(--font-inter), sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-sora), sans-serif;
+  color: #2B1F12;
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-8 py-4 bg-brand-forest text-white rounded-full font-semibold transition-all hover:scale-105 active:scale-95;
+  }
+  .btn-outline {
+    @apply px-8 py-4 border-2 border-brand-charcoal text-brand-charcoal rounded-full font-semibold transition-all hover:bg-brand-charcoal hover:text-white hover:scale-105 active:scale-95;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF8ED;
+}
+::-webkit-scrollbar-thumb {
+  background: #F5A623;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FFCE54;
+}
